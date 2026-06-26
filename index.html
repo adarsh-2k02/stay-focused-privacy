@@ -5,64 +5,195 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy Policy & Support - Stay Focused Tracker</title>
     <style>
+        :root {
+            --primary-color: #8A2BE2;
+            --primary-light: #f1ebfc;
+            --text-dark: #2c2536;
+            --text-muted: #6b6275;
+            --bg-color: #f7f6fa;
+            --card-bg: #ffffff;
+            --border-color: #e5e1ec;
+        }
+
         body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
             line-height: 1.6;
-            color: #333;
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 20px;
-            background-color: #f9f9f9;
+            color: var(--text-dark);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 40px 20px;
         }
+
         .container {
-            background-color: #fff;
+            max-width: 760px;
+            margin: 0 auto;
+            background-color: var(--card-bg);
             padding: 40px;
-            border-radius: 8px;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(138, 43, 226, 0.06);
+            border: 1px solid var(--border-color);
         }
-        h1 { color: #2c3e50; border-bottom: 2px solid #eee; padding-bottom: 10px; }
-        h2 { color: #34495e; margin-top: 30px; }
-        p { margin-bottom: 15px; }
-        .support-section {
-            background-color: #e8f4f8;
+
+        h1 {
+            color: var(--primary-color);
+            font-size: 2.2rem;
+            margin-top: 0;
+            margin-bottom: 10px;
+            font-weight: 800;
+        }
+
+        .last-updated {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 30px;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 15px;
+        }
+
+        h2 {
+            color: var(--primary-color);
+            font-size: 1.4rem;
+            margin-top: 35px;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        p, li {
+            font-size: 1.05rem;
+            color: #3e3846;
+        }
+
+        ul {
+            padding-left: 20px;
+            margin-bottom: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .alert-box {
+            background-color: var(--primary-light);
             padding: 20px;
-            border-radius: 6px;
-            border-left: 4px solid #3498db;
-            margin-top: 40px;
+            border-radius: 12px;
+            border-left: 4px solid var(--primary-color);
+            margin: 25px 0;
         }
-        a { color: #3498db; text-decoration: none; font-weight: bold; }
-        a:hover { text-decoration: underline; }
+
+        .alert-box p {
+            margin: 0;
+            font-weight: 500;
+            color: #581b94;
+        }
+
+        .service-card {
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            padding: 15px 20px;
+            margin-bottom: 15px;
+            background-color: #faf9fc;
+        }
+
+        .service-card strong {
+            color: var(--primary-color);
+            display: inline-block;
+            margin-bottom: 5px;
+        }
+
+        .support-section {
+            background-color: #faf9fc;
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px dashed var(--primary-color);
+            margin-top: 45px;
+        }
+
+        .support-section h2 {
+            margin-top: 0;
+        }
+
+        a {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.2s ease;
+        }
+
+        a:hover {
+            color: #6a1b9a;
+            text-decoration: underline;
+        }
+        
+        .email-link {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background-color: var(--primary-color);
+            color: #ffffff;
+            border-radius: 8px;
+            font-weight: 600;
+        }
+        
+        .email-link:hover {
+            background-color: #6a1b9a;
+            color: #ffffff;
+            text-decoration: none;
+        }
+
+        @media (max-width: 600px) {
+            body { padding: 15px 10px; }
+            .container { padding: 25px 20px; }
+            h1 { font-size: 1.8rem; }
+        }
     </style>
 </head>
 <body>
     <div class="container">
         <h1>Privacy Policy</h1>
-        <p><strong>Last Updated: March 14, 2026</strong></p>
+        <div class="last-updated">Last Updated: March 14, 2026</div>
 
-        <h2>1. Data Collection and Storage</h2>
-        <p>Stay Focused Tracker is designed with your privacy in mind. All personal data, including your profile information, daily habits, financial budget records, and focus timer logs, are stored locally on your device. We do not transmit, upload, or store your personal data on external servers.</p>
+        <h2>1. Data Storage and Privacy</h2>
+        <p><strong>Stay Focused Tracker</strong> (referred to as "the App") is built to prioritize your privacy. All your user profile settings, daily habits, task lists, financial budget entries, and focus session timer logs are stored <strong>strictly locally</strong> on your mobile device. We do not transmit, upload, host, or store your personal user records on external servers.</p>
 
-        <h2>2. Permissions</h2>
-        <p>The app requires the following permissions to function correctly:</p>
+        <h2>2. App Permissions</h2>
+        <p>The App requests and utilizes the following device permissions solely to deliver core services:</p>
         <ul>
-            <li><strong>Notifications:</strong> Used strictly to provide local alerts for your scheduled tasks and habit reminders.</li>
+            <li><strong>Notifications:</strong> Used exclusively to deliver local reminders for your scheduled tasks, habits, and focus timer completions. No data is collected or sent remotely through this service.</li>
         </ul>
 
-        <h2>3. Third-Party Services</h2>
-        <p>The app does not share your local data with third-party tracking or advertising networks.</p>
+        <h2>3. Third-Party Integrations</h2>
+        <p>The App integrates trustworthy third-party SDKs to serve advertisements, track stability, and offer store recommendations. These services may collect certain anonymous device identifiers as described below:</p>
 
-        <h2>4. Data Retention and Deletion</h2>
-        <p>Because your data is stored locally, you maintain complete control over it. You can delete individual records within the app, or clear all data entirely by uninstalling the app or clearing the app's data in your device settings.</p>
+        <div class="service-card">
+            <strong>Google AdMob (Advertising)</strong>
+            <p>We use Google AdMob to display banner and rewarded advertisements. AdMob collects anonymous mobile advertising IDs (such as Android AD ID) and IP addresses to serve and measure non-personalized or personalized ads. For more information, please review the <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google Ads Privacy Policy</a>.</p>
+        </div>
+
+        <div class="service-card">
+            <strong>Firebase Crashlytics (Diagnostics)</strong>
+            <p>To identify glitches and improve performance, the App uses Firebase Crashlytics. This SDK collects crash logs, device model details, and operating system versions when an error occurs. This data contains no personally identifiable information. You can review the <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy Policy</a>.</p>
+        </div>
+
+        <div class="service-card">
+            <strong>Amazon Associates Program (Affiliate Links)</strong>
+            <p>The App participates in the Amazon Services LLC Associates Program. When you tap on items in the shopping/grocery section, you are redirected to Amazon via affiliate links using our associate tag. This allows us to earn advertising fees from qualifying purchases at no additional cost to you.</p>
+        </div>
+
+        <h2>4. Data Retention and Control</h2>
+        <p>Since your databases are housed locally, you possess absolute control over your records. You can modify or delete individual entries inside the App, clear the App's storage via your mobile system settings, or purge all data entirely by uninstalling the App.</p>
+
+        <h2>5. Children's Privacy</h2>
+        <p>The App is not intended for use by children under the age of 13. We do not knowingly collect personal information from children.</p>
 
         <div class="support-section">
             <h2>Help & Support Center</h2>
-            <p>We are always looking to improve. If you need assistance, please reach out to us:</p>
+            <p>We are dedicated to improving Stay Focused Tracker. Please reach out to us if you need help, want to suggest updates, or find a bug:</p>
             <ul>
-                <li><strong>Report a Bug:</strong> Found something broken? Let us know so we can fix it.</li>
-                <li><strong>Send a Suggestion:</strong> Have an idea for a new feature? We'd love to hear it.</li>
-                <li><strong>Contact Support:</strong> For all other inquiries.</li>
+                <li><strong>Report a Bug:</strong> Tell us what broke so we can patch it up.</li>
+                <li><strong>Feature Suggestions:</strong> Share ideas for future versions.</li>
+                <li><strong>General Inquiries:</strong> Any other support issues.</li>
             </ul>
-            <p>📧 Email us directly at: <a href="mailto:furtitudebackup@gmail.com">furtitudebackup@gmail.com</a></p>
+            <a href="mailto:adarshverma3k12@gmail.com" class="email-link">📧 Email Support: adarshverma3k12@gmail.com</a>
         </div>
     </div>
 </body>
