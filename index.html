@@ -13,6 +13,8 @@
             --bg-color: #f7f6fa;
             --card-bg: #ffffff;
             --border-color: #e5e1ec;
+            --success-color: #2e7d32;
+            --success-bg: #e8f5e9;
         }
 
         body {
@@ -132,6 +134,8 @@
             color: #ffffff;
             border-radius: 8px;
             font-weight: 600;
+            border: none;
+            cursor: pointer;
         }
         
         .email-link:hover {
@@ -150,39 +154,51 @@
 <body>
     <div class="container">
         <h1>Privacy Policy</h1>
-        <div class="last-updated">Last Updated: March 14, 2026</div>
+        <div class="last-updated">Last Updated: July 9, 2026</div>
 
-        <h2>1. Data Storage and Privacy</h2>
-        <p><strong>Stay Focused Tracker</strong> (referred to as "the App") is built to prioritize your privacy. All your user profile settings, daily habits, task lists, financial budget entries, and focus session timer logs are stored <strong>strictly locally</strong> on your mobile device. We do not transmit, upload, host, or store your personal user records on external servers.</p>
+        <h2>1. Local-First Data Storage</h2>
+        <p><strong>Stay Focused Tracker</strong> (referred to as "the App") prioritizes your privacy above all else. Your settings, daily habits, task checklists, budget transaction ledgers, and focus session timer logs are stored <strong>locally on your device</strong>. We do not host, sync, or transmit your database files to any external servers.</p>
 
-        <h2>2. App Permissions</h2>
-        <p>The App requests and utilizes the following device permissions solely to deliver core services:</p>
+        <h2>2. In-App Purchases & Financial Data</h2>
+        <p>The App offers a premium tier (Lifestyle Pro) via In-App Purchases (IAP). When you make a purchase:</p>
         <ul>
-            <li><strong>Notifications:</strong> Used exclusively to deliver local reminders for your scheduled tasks, habits, and focus timer completions. No data is collected or sent remotely through this service.</li>
+            <li>Transactions are processed securely through the official storefront (Google Play Billing or Amazon In-App Purchasing).</li>
+            <li><strong>No billing, card numbers, or banking credentials are ever processed or stored by the App.</strong> The App only receives a secure cryptographically signed receipt token from the app store to confirm your purchase status.</li>
         </ul>
 
-        <h2>3. Third-Party Integrations</h2>
-        <p>The App integrates trustworthy third-party SDKs to serve advertisements, track stability, and offer store recommendations. These services may collect certain anonymous device identifiers as described below:</p>
+        <h2>3. Reward Ads & 12-Hour Feature Passes</h2>
+        <p>For users on the free tier, the App utilizes a temporary feature unlock loop. Users can watch short rewarded video ads to unlock premium visual themes, local Lo-Fi music tracks, or Spotify launching features for exactly 12 hours. The expiration timestamp of this pass is saved locally inside your device's preferences storage.</p>
+
+        <h2>4. Device Permissions</h2>
+        <p>To deliver core functionality, the App requests access to the following native system permissions:</p>
+        <ul>
+            <li><strong>Notifications:</strong> Used to send local alerts for task deadlines, habit schedules, and focus session timer completions.</li>
+            <li><strong>Exact Alarms:</strong> Used to trigger alarms exactly at your configured habit reminders.</li>
+            <li><strong>Media & Storage Access:</strong> Utilized only when saving exported database tables (PDF or CSV formats) to your local downloads folder, or for attaching optional user icons.</li>
+        </ul>
+
+        <h2>5. Third-Party Integrations</h2>
+        <p>The App integrates trustworthy SDKs to serve advertisements, track stability, and offer affiliate redirection. These services do not collect personal identify information, but may read anonymous system identifiers:</p>
 
         <div class="service-card">
             <strong>Google AdMob (Advertising)</strong>
-            <p>We use Google AdMob to display banner and rewarded advertisements. AdMob collects anonymous mobile advertising IDs (such as Android AD ID) and IP addresses to serve and measure non-personalized or personalized ads. For more information, please review the <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google Ads Privacy Policy</a>.</p>
+            <p>Used to display banner and rewarded ads. AdMob collects anonymous mobile advertising IDs (such as Android AD ID) and IP addresses to serve and measure non-personalized or personalized ads. Review the <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google Ads Privacy Policy</a>.</p>
         </div>
 
         <div class="service-card">
             <strong>Firebase Crashlytics (Diagnostics)</strong>
-            <p>To identify glitches and improve performance, the App uses Firebase Crashlytics. This SDK collects crash logs, device model details, and operating system versions when an error occurs. This data contains no personally identifiable information. You can review the <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy Policy</a>.</p>
+            <p>Used to log crashes and system errors. Collected details are anonymous and include crash logs, device models, and operating system versions. Review the <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy Policy</a>.</p>
         </div>
 
         <div class="service-card">
-            <strong>Amazon Associates Program (Affiliate Links)</strong>
-            <p>The App participates in the Amazon Services LLC Associates Program. When you tap on items in the shopping/grocery section, you are redirected to Amazon via affiliate links using our associate tag. This allows us to earn advertising fees from qualifying purchases at no additional cost to you.</p>
+            <strong>Amazon Associates Program & IAP (Affiliate & Billing)</strong>
+            <p>Participants in the Amazon Services LLC Associates Program. Tapping shopping items redirects to Amazon via affiliate links to earn fees. Amazon IAP SDK interfaces with the Amazon Appstore client for billing receipt verification. Review the <a href="https://www.amazon.com/gp/help/customer/display.html?nodeId=468496" target="_blank" rel="noopener">Amazon Privacy Notice</a>.</p>
         </div>
 
-        <h2>4. Data Retention and Control</h2>
+        <h2>6. Data Control & Uninstallation</h2>
         <p>Since your databases are housed locally, you possess absolute control over your records. You can modify or delete individual entries inside the App, clear the App's storage via your mobile system settings, or purge all data entirely by uninstalling the App.</p>
 
-        <h2>5. Children's Privacy</h2>
+        <h2>7. Children's Privacy</h2>
         <p>The App is not intended for use by children under the age of 13. We do not knowingly collect personal information from children.</p>
 
         <div class="support-section">
